@@ -1,3 +1,3 @@
 # Welcome to the QoSE-DWG wiki!
 
-- [Terms and Concepts](TermsAndConcepts)
+- [Common QoSE Terms and Concepts](CommonQOSETermsAndConcepts)
