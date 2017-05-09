@@ -20,8 +20,7 @@ result of an operation, returned from a server to a client
 ### schema
 formal description of a model [ISO 19101, ISO 19103, ISO 19109, ISO 19118]
 
-### server
-### service instance
+### server / service instance
 a particular instance of a service [ISO 19119 edited]
 
 ### service
