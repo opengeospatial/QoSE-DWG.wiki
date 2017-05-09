@@ -4,6 +4,8 @@
 
 ## Terms and Concepts
 
+> Note: in alphabetical order
+
 ### operation
 specification of a transformation or query that an object may be called to execute [ISO
 19119]
