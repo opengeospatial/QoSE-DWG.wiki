@@ -1,1 +1,0 @@
-Ensuring Quality of Experience with OGC Web Services
