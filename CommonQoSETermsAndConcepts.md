@@ -23,7 +23,7 @@ variable whose name and value are included in an operation request or response [
 technical reliability and performance of a network service. Typically measured using metrics like error rates, throughput, availability and delay or request response time [1]
 
 ### Quality of (User) Experience (QoE)
-holistic, qualitative measure of the customers' experience of the application or service. It encompasses both the user experience and the customer support experience of the evaluated applications and/or services [1]
+holistic, qualitative measure of a client's experience with the application or service. It encompasses the system/machine, user and customer support experience of the evaluated applications and/or services [1]
 
 ### request
 invocation of an operation by a client [2]
