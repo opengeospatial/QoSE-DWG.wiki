@@ -2,6 +2,8 @@
 
 ## Overview
 
+The below list provides common definitions around the OGC QoSE domain.  They are intended to be directly used by various DWG documents (best practices, discussion papers, etc.).  This wiki page acts as a continuous working area.
+
 ## Terms and Concepts
 
 > Note: in alphabetical order
